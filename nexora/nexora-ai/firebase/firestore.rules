@@ -1,0 +1,48 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner() {
+      return isSignedIn()
+        && request.auth.token.email != null
+        && request.auth.token.email.lower() == 'nexoraai789@gmail.com';
+    }
+
+    // Private assistant records. A user sees their own records; the site
+    // owner account sees every record. No other account can read them.
+    match /assistants/{assistantId} {
+      allow get: if isOwner()
+        || (isSignedIn() && resource.data.ownerId == request.auth.uid);
+
+      allow list: if isOwner()
+        || (isSignedIn() && resource.data.ownerId == request.auth.uid);
+
+      allow create: if isSignedIn()
+        && request.resource.data.ownerId == request.auth.uid;
+
+      allow update, delete: if isOwner()
+        || (isSignedIn() && resource.data.ownerId == request.auth.uid);
+    }
+
+    // Public share profile. Only the fields written by the Studio are public.
+    // Anyone can open a shared page by its random ID, but no one can list all
+    // shared profiles except the owner.
+    match /shared/{shareId} {
+      allow get: if true;
+      allow list: if isOwner();
+      allow create: if isSignedIn()
+        && (isOwner() || request.resource.data.ownerId == request.auth.uid);
+      allow update, delete: if isOwner()
+        || (isSignedIn() && resource.data.ownerId == request.auth.uid);
+    }
+
+    // Everything else is denied by default.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "nexora-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXORA AI — static AI tool discovery, recorded experiments, services and editorial resources.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}

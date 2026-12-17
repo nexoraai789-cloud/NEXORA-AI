@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F2F0E9">
+  <title>Privacy Policy — NEXORA AI</title>
+  <meta name="description" content="How the NEXORA AI prototype handles data: what stays in your browser, what is not collected, and what changes when a backend is connected.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://nexora-ai.example/pages/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NEXORA AI">
+  <meta property="og:title" content="Privacy Policy — NEXORA AI">
+  <meta property="og:description" content="Your data, in plain language. What this site stores, what it does not do, and the choices you have.">
+  <meta property="og:url" content="https://nexora-ai.example/pages/privacy.html">
+  <meta property="og:image" content="https://nexora-ai.example/assets/images/cover-landscape.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=15">
+  <script src="/assets/js/i18n.js?v=13"></script>
+</head>
+<body data-page="privacy">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="siteHeader"></div>
+  <main id="main" tabindex="-1">
+    <div id="pageRoot" class="page-loading"><span class="spinner" aria-hidden="true"></span><p>Loading the privacy policy…</p></div>
+    <noscript><div class="container section"><div class="notice notice-error">This page needs JavaScript. Enable JavaScript and reload the page.</div></div></noscript>
+  </main>
+  <template id="privacyTemplate">
+    <div class="container">
+      <div class="page-head">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Privacy Policy</span></nav>
+        <span class="eyebrow">Privacy</span>
+        <h1>Privacy Policy</h1>
+        <p class="lead">Your data, in plain language. This policy explains what the NEXORA AI prototype stores, what it does not collect, and what will change when a backend is connected.</p>
+        <div class="meta-line"><span>Last updated: <strong>17 December 2026</strong></span><span class="sep"></span><span>Applies to: NEXORA AI public pages and the Admin prototype</span></div>
+      </div>
+
+      <div class="notice notice-lime" style="margin-bottom:26px"><span class="icon-tile lime" aria-hidden="true">i</span><span><strong>The short version:</strong> this site has no analytics and no mailing service. Most features store your choices in this browser only. When cloud storage is configured, NEXORA AI Studio uses Firebase to save assistants and reference files; the rest of the site stays local.</span></div>
+
+      <div class="detail-layout">
+        <div class="detail-main">
+          <section class="detail-section">
+            <span class="eyebrow mini">What this site stores</span>
+            <h2>Data kept in your browser</h2>
+            <p>The NEXORA AI prototype uses your browser’s local storage to remember preferences and form entries. This data stays on your device. It is not sent to NEXORA AI and it is not shared with anyone.</p>
+            <p><strong>AI Studio cloud option:</strong> when cloud storage is configured, AI Studio signs you in with Google Firebase Authentication and saves your assistants, instructions and uploaded reference files in Firebase Firestore and Cloud Storage. Private assistants are readable only by you and the site owner account. A shared link shows only a public profile: name, persona, task, model, greeting and starter prompts. It never shows private instructions or reference files.</p>
+            <p><strong>AI Studio live test:</strong> when the site owner turns on live AI, the test area sends your test message, the assistant settings (including private instructions) and the extracted text of reference files through the NEXORA server to the AI provider chosen by the site owner. The provider returns a reply. The provider key stays on the server. If live AI is off, the test area uses a local demo reply in your browser. On a public share page, live replies use only the public profile, not private instructions or files.</p>
+            <ul class="feature-list" style="grid-template-columns:1fr">
+              <li><span class="check">✓</span><span><strong>nexora.content.v1</strong> — edits made in the Admin prototype to models, services, experiments, articles and settings.</span></li>
+              <li><span class="check">✓</span><span><strong>nexora.favorites.v1</strong> — the models you save with the heart button.</span></li>
+              <li><span class="check">✓</span><span><strong>nexora.recent.v1</strong> — the last models you opened, so the Saved page can show them again.</span></li>
+              <li><span class="check">✓</span><span><strong>nexora.theme.v1</strong> — your choice of light or dark appearance.</span></li>
+              <li><span class="check">✓</span><span><strong>nexora.lang.v1</strong> — your choice of English or Arabic interface.</span></li>
+              <li><span class="check">✓</span><span><strong>nexora.newsletter.v1</strong> — the email address you type in the newsletter form. No email is sent.</span></li>
+              <li><span class="check">✓</span><span><strong>Contact and service requests</strong> — the name, email, subject, service type and message you submit. The request is stored locally and shown in the Admin prototype. No email is sent.</span></li>
+            </ul>
+            <p class="small muted" style="margin-top:14px">Please do not enter passwords, payment details, identity documents or confidential information into any prototype form.</p>
+          </section>
+
+          <section class="detail-section">
+            <span class="eyebrow mini">What we do not do</span>
+            <h2>No tracking, no accounts, no sale of data</h2>
+            <ul class="bullet-list">
+              <li>We do not use analytics, advertising pixels or behavioural tracking on this prototype.</li>
+              <li>We do not create user accounts or collect sign-in credentials.</li>
+              <li>We do not sell, rent or trade personal data.</li>
+              <li>We do not send marketing email. The newsletter form is a local-only demonstration.</li>
+              <li>We do not use cookies for advertising or cross-site tracking.</li>
+            </ul>
+          </section>
+
+          <section class="detail-section">
+            <span class="eyebrow mini">Third-party links and services</span>
+            <h2>When you leave this site</h2>
+            <p>Model cards and review pages link to official provider websites and pricing pages. Those sites have their own privacy policies and terms. Read them before you create an account or share personal data.</p>
+            <p>This prototype loads web fonts from Google Fonts. Google may receive standard technical information such as your IP address and browser details when the font files are requested. If you open the Admin prototype, all data still stays in this browser. The separate Studio Admin uses Firebase Authentication and is restricted to the owner email. When live AI is enabled, test messages, assistant settings and reference text are sent to the AI provider named by the site owner to generate replies. That provider has its own privacy policy.</p>
+          </section>
+
+          <section class="detail-section">
+            <span class="eyebrow mini">Your choices</span>
+            <h2>How to remove local data</h2>
+            <p>You can clear this prototype’s data at any time. In most browsers, open your browser settings, find the options for site data or cookies for this site, and delete them. You can also use the reset option in the Admin prototype to restore the original sample content.</p>
+            <p>Clearing browser data removes your saved models, theme, language choice, newsletter entry, locally saved requests and Admin edits. It does not delete assistants saved in the Studio cloud. To delete those, open Studio Admin as the owner and remove the assistant, or ask NEXORA AI at the company email below.</p>
+          </section>
+
+          <section class="detail-section">
+            <span class="eyebrow mini">When a backend is connected</span>
+            <h2>What will change after launch</h2>
+            <p>A production launch needs a real backend for shared content, secure admin sign-in, email delivery and spam protection. When that happens, this policy must be updated before any personal data is collected. The update will name the provider, the purpose, the retention period and how to request deletion.</p>
+            <div class="notice" style="margin-top:14px"><span><strong>Prototype status:</strong> without cloud configuration, no server-side storage exists in this version. Until cloud storage is configured, NEXORA AI cannot access, export or delete data stored in your browser.</span></div>
+          </section>
+
+          <section class="detail-section" id="privacy-contact">
+            <span class="eyebrow mini">Contact about privacy</span>
+            <h2>Questions about this policy</h2>
+            <p>Email <strong>nexoraai789@gmail.com</strong> about privacy, data access or deletion. You can also use the <a class="text-link" href="/pages/contact.html">contact page</a>; the form in this prototype saves locally in your browser only.</p>
+          </section>
+        </div>
+
+        <aside class="detail-aside" aria-label="Privacy summary">
+          <div class="aside-card">
+            <h3>At a glance</h3>
+            <dl class="fact-list">
+              <div class="fact-row"><dt class="k">Storage</dt><dd class="v">This browser; Studio cloud when configured</dd></div>
+              <div class="fact-row"><dt class="k">Analytics</dt><dd class="v">None</dd></div>
+              <div class="fact-row"><dt class="k">Accounts</dt><dd class="v">None</dd></div>
+              <div class="fact-row"><dt class="k">Emails sent</dt><dd class="v">None</dd></div>
+              <div class="fact-row"><dt class="k">Policy date</dt><dd class="v">17 December 2026</dd></div>
+            </dl>
+          </div>
+          <div class="aside-card">
+            <h3>Related pages</h3>
+            <div class="tag-row"><a class="tag" href="/pages/about.html">About NEXORA AI</a><a class="tag" href="/pages/about.html#how-we-label">How we label content</a><a class="tag" href="/pages/contact.html">Contact</a></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </template>
+  <div id="siteFooter"></div>
+  <script src="/assets/js/data.js?v=13"></script>
+  <script src="/assets/js/content-data.js?v=13"></script>
+  <script src="/assets/js/ar-data.js?v=13"></script>
+  <script src="/assets/js/ar-models.js?v=13"></script>
+  <script src="/assets/js/ar-content.js?v=13"></script>
+  <script src="/assets/js/ar-articles.js?v=13"></script>
+    <script src="/assets/js/ar-ui-extra.js?v=13"></script>
+  <script src="/assets/js/store.js?v=13"></script>
+  <script src="/assets/js/ui.js?v=13"></script>
+  <script src="/script.js?v=13"></script>
+</body>
+</html>

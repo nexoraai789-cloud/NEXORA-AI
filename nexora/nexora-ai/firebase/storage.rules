@@ -1,0 +1,29 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner() {
+      return isSignedIn()
+        && request.auth.token.email != null
+        && request.auth.token.email.lower() == 'nexoraai789@gmail.com';
+    }
+
+    // Reference files live under the uploader's UID. Only that user and the
+    // site owner can read or change them. Files never become public.
+    match /assistants/{uid}/{assistantId}/{fileName} {
+      allow read: if isSignedIn() && (request.auth.uid == uid || isOwner());
+      allow write: if isSignedIn()
+        && (request.auth.uid == uid || isOwner())
+        && request.resource.size <= 10 * 1024 * 1024;
+      allow delete: if isSignedIn() && (request.auth.uid == uid || isOwner());
+    }
+
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

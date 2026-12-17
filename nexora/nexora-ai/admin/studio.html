@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F2F0E9">
+  <meta name="robots" content="noindex, nofollow">
+  <title>AI Studio Admin — NEXORA AI</title>
+  <meta name="description" content="Owner-only admin for NEXORA AI Studio assistants.">
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=15">
+  <link rel="stylesheet" href="/admin/admin.css?v=1">
+  <link rel="stylesheet" href="/studio.css?v=1">
+</head>
+<body class="admin-body studio-admin-body">
+  <a class="skip-link" href="#studioAdminRoot">Skip to admin content</a>
+  <div id="studioAdminRoot" class="page-loading">
+    <span class="spinner" aria-hidden="true"></span>
+    <p>Loading the Studio admin…</p>
+  </div>
+  <script src="/assets/js/ui.js?v=13"></script>
+  <script src="/assets/js/cloud-config.js?v=1"></script>
+  <script src="/assets/js/cloud.js?v=1"></script>
+  <script src="/assets/js/studio.js?v=3"></script>
+  <script>
+    (function () {
+      var boot = function () {
+        var root = document.getElementById('studioAdminRoot');
+        if (window.NexoraStudio) window.NexoraStudio.initStudioAdmin(root);
+      };
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+      else boot();
+    })();
+  </script>
+  <noscript><div class="admin-noscript">The Studio admin needs JavaScript. Enable JavaScript and reload this page.</div></noscript>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Netlify redirects for the NEXORA AI static site.
+#
+# Existing files are served first. This catch-all only handles unknown paths
+# and returns the branded 404 page with a real 404 status code.
+/*    /pages/404.html    404
