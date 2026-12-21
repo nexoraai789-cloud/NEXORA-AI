@@ -12,12 +12,12 @@
 window.NEXORA_CONFIG = {
   ownerEmail: 'nexoraai789@gmail.com',
   firebase: {
-    apiKey: '',
-    authDomain: '',
-    projectId: '',
-    storageBucket: '',
-    messagingSenderId: '',
-    appId: ''
+    apiKey: 'AIzaSyBHtMVWNYr25ogCT424mPKm-zVPty6cmc',
+    authDomain: 'nexora-ai-dcc27.firebaseapp.com',
+    projectId: 'nexora-ai-dcc27',
+    storageBucket: 'nexora-ai-dcc27.firebasestorage.app',
+    messagingSenderId: '676529129810',
+    appId: '1:676529129810:web:71b08e0f1a17e91c74928b'
   },
   studio: {
     maxFiles: 5,
