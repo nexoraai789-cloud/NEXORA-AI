@@ -1,5 +1,5 @@
 # Netlify redirects for the NEXORA AI static site.
 #
-# Existing files are served first. This catch-all only handles unknown paths
-# and returns the branded 404 page with a real 404 status code.
-/*    /pages/404.html    404
+# The branded 404 catch-all now lives in netlify.toml, after the /api/chat
+# rule. Rules in this file run before netlify.toml, so a catch-all here would
+# swallow /api/chat and the AI Studio endpoint would return 404.
