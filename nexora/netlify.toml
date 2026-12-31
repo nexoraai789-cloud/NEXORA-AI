@@ -7,7 +7,6 @@
 
 [functions]
   directory = "netlify/functions"
-  node_version = "20"
 
 # Secure AI test endpoint for AI Studio. The provider key stays in server
 # environment variables (see docs/STUDIO-AI.md).
@@ -16,6 +15,13 @@
   to = "/.netlify/functions/chat"
   status = 200
   force = true
+
+# Branded 404 for unknown paths. Existing files are served first, and this
+# must stay after the /api/chat rule above.
+[[redirects]]
+  from = "/*"
+  to = "/pages/404.html"
+  status = 404
 
 [[headers]]
   for = "/*"
